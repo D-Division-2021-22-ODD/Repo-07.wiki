@@ -24,7 +24,7 @@
 
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1|To and fro motion of arm|Servo motor|DC Motor|Stepper Motor|Roller w/DC Motors|
+|1|To and fro motion of arm|Servo motor|DC Motor|Stepper Motor|Roller with DC Motors|
 |2|Playing music|Aurdino mega|Raspberry pi|Ardino uno|MCU|
 |3|Indicators|LED indicator|Buzzer|Speakers|LCD Display|
 |4|Playing keys|Metal|3D Printed|Acrylic|Plastic|
