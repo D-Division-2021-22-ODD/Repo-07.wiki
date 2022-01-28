@@ -4,7 +4,7 @@
 |------|------------|-----------|--------|
 |1|Abhishek S Deshpande|01fe21bme079|419|
 |2|Abhiram Arun Tammannavar|01fe21bme080|420|
-|3|Smruti s Ballary|01fe21bar034|443|
+|3|Smruti S Ballary|01fe21bar034|443|
 |4|Heena Munavalli|01fe21bar035|444|
 
 ### ## ##INTRODUCTION
