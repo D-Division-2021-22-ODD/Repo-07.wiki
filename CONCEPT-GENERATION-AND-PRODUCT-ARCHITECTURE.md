@@ -15,11 +15,11 @@
 
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1|To and fro motion of arm|Servo motor|DC Motor|Stepper Motor|Roller with DC Motors|
+|1|To and fro motion of armature|Servo motor|DC Motor|Stepper Motor|Conveyor with DC Motors|
 |2|Playing music|Aurdino mega|Raspberry pi|Ardino uno|MCU|
-|3|Indicators|LED indicator|Buzzer|Speakers|LCD Display|
+|3|Indicators|LED Indicator|Buzzer|Speakers|LCD Display|
 |4|Playing keys|Metal|3D Printed|Acrylic|Plastic|
-|5|Rument body and pro|Wooden|Acrylic Material|Readymade Platic|Steel|
+|5|Rument body type|Wooden|Acrylic Material|Readymade Plastic|Steel|
 
 
 4.4 GENERATED CONCEPTS
