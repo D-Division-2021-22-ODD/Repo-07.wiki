@@ -8,6 +8,8 @@
 |4| Control the bot| Option to on and off the bot|
 
 ## 4.2 FUNCTION TREE
+![Function tree](![WhatsApp Image 2022-01-26 at 11 01 18 PM](https://user-images.githubusercontent.com/97381120/151693943-22239953-a78c-4088-85a7-226f48871114.jpeg))
+
 
 ## 4.3 MORPHOLOGICAL CHART
 
